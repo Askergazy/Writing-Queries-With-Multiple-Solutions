@@ -1,7 +1,7 @@
--- =========================================================
+
 -- 1. Which staff members made the highest revenue
 --    for each store in 2017?
--- =========================================================
+
 
 -- Solution 1: GROUP BY + CTE + MAX
 
@@ -73,12 +73,10 @@ WHERE revenue_rank = 1
 ORDER BY store_id;
 
 
--- =========================================================
 -- 2. Which five movies were rented more than the others,
 --    and what is the expected age of the audience?
--- =========================================================
 
--- Solution 1: ORDER BY + LIMIT
+--Solution 1: ORDER BY + LIMIT
 
 SELECT
     f.film_id,
@@ -129,10 +127,8 @@ WHERE rental_rank <= 5
 ORDER BY rental_count DESC;
 
 
--- =========================================================
 -- 3. Which actors/actresses didn't act for a longer
 --    period of time than the others?
--- =========================================================
 
 -- Assumption:
 -- We determine inactivity period using the latest film release year.
@@ -198,9 +194,7 @@ FROM (
 WHERE inactivity_rank = 1;
 
 
--- =========================================================
 -- Clarification Notes
--- =========================================================
 
 -- 1. "Highest revenue" interpreted as:
 --    total payment amount processed by staff in 2017.
